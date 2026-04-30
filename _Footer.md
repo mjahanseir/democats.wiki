@@ -1,1 +1,1 @@
-hi wiki
+(c) Mohammad 2026
